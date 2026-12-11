@@ -1,0 +1,138 @@
+/* Hand-tuned dark theme for classic codeforces.com, using the m1 palette. Active when <html data-cf-dark>. */
+html[data-cf-dark]{
+  --bg:#161a1f; --surface:#1e252e; --surface2:#242c37; --row:#2b3340;
+  --text:#e2e8f0; --muted:#a8b1bf; --link:#8ab4ff; --visited:#c9a7ff;
+  --border:#495466; --caption:#9fbfff; --hl:#1b3a57;
+  color-scheme:dark;
+}
+html[data-cf-dark], html[data-cf-dark] body{background:var(--bg)!important;color:var(--text)!important}
+html[data-cf-dark] #body, html[data-cf-dark] #pageContent, html[data-cf-dark] .content-with-sidebar{background:transparent!important}
+
+/* Text and links */
+html[data-cf-dark] a{color:var(--link)}
+html[data-cf-dark] a:visited{color:var(--visited)}
+html[data-cf-dark] h1, html[data-cf-dark] h2, html[data-cf-dark] h3, html[data-cf-dark] h4,
+html[data-cf-dark] .title, html[data-cf-dark] .caption, html[data-cf-dark] .ttypography{color:var(--text)!important}
+html[data-cf-dark] .caption.titled, html[data-cf-dark] .roundbox .titled{color:var(--caption)!important}
+html[data-cf-dark] .small, html[data-cf-dark] .smaller, html[data-cf-dark] .meta, html[data-cf-dark] .info,
+html[data-cf-dark] .contest-state-phase, html[data-cf-dark] .format-time, html[data-cf-dark] #footer{color:var(--muted)!important}
+
+/* Header and menu */
+html[data-cf-dark] #header, html[data-cf-dark] .menu-box, html[data-cf-dark] .second-level-menu{background:var(--bg)!important}
+html[data-cf-dark] .menu-list-container, html[data-cf-dark] .menu-list li, html[data-cf-dark] .second-level-menu-list li{background:transparent!important}
+html[data-cf-dark] .menu-list a, html[data-cf-dark] .second-level-menu-list a{color:var(--text)!important}
+html[data-cf-dark] .second-level-menu-list li.backLava, html[data-cf-dark] .second-level-menu-list li.current{background:var(--surface2)!important}
+html[data-cf-dark] .lang-chooser, html[data-cf-dark] .lang-chooser a{color:var(--muted)!important}
+
+/* Boxes, sidebar, blocks */
+html[data-cf-dark] .roundbox, html[data-cf-dark] .sidebox, html[data-cf-dark] .topic, html[data-cf-dark] .comment-table,
+html[data-cf-dark] .problem-statement, html[data-cf-dark] .content, html[data-cf-dark] .facebox .content,
+html[data-cf-dark] .popup, html[data-cf-dark] .ui-dialog, html[data-cf-dark] .ui-widget-content, html[data-cf-dark] .notice{
+  background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] .roundbox .rtable, html[data-cf-dark] .roundbox .rtable td{background:transparent!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] .roundbox .lt, html[data-cf-dark] .roundbox .rt, html[data-cf-dark] .roundbox .lb, html[data-cf-dark] .roundbox .rb,
+html[data-cf-dark] .roundbox .ilt, html[data-cf-dark] .roundbox .irt{display:none!important}
+html[data-cf-dark] .roundbox{border:1px solid var(--border)!important;border-radius:6px}
+html[data-cf-dark] .sidebox .caption, html[data-cf-dark] .roundbox .titled{border-color:var(--border)!important}
+
+/* Data tables, standings */
+html[data-cf-dark] .datatable{background:var(--surface2)!important}
+html[data-cf-dark] .datatable table, html[data-cf-dark] .datatable td, html[data-cf-dark] .datatable th,
+html[data-cf-dark] table.standings td, html[data-cf-dark] table.standings th, html[data-cf-dark] table.problems td, html[data-cf-dark] table.problems th,
+html[data-cf-dark] .status-frame-datatable td, html[data-cf-dark] .status-frame-datatable th{
+  background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] .datatable tr:nth-child(odd) td, html[data-cf-dark] td.dark, html[data-cf-dark] tr.dark td,
+html[data-cf-dark] .datatable td.dark{background:var(--surface2)!important}
+html[data-cf-dark] .datatable .ilt, html[data-cf-dark] .datatable .irt, html[data-cf-dark] .datatable .lt, html[data-cf-dark] .datatable .rt,
+html[data-cf-dark] .datatable .lb, html[data-cf-dark] .datatable .rb{display:none!important}
+html[data-cf-dark] tr.highlighted-row td, html[data-cf-dark] .highlighted-row td, html[data-cf-dark] td.contestant-cell.highlighted{background:var(--hl)!important}
+html[data-cf-dark] tr.accepted-problem td, html[data-cf-dark] tr.accepted-problem{background:#1d3b2a!important}
+html[data-cf-dark] tr.rejected-problem td, html[data-cf-dark] tr.rejected-problem{background:#3d2226!important}
+html[data-cf-dark] .cell-accepted, html[data-cf-dark] .cell-passed-system-test{color:#38d66b!important}
+html[data-cf-dark] .cell-rejected, html[data-cf-dark] .cell-failed-system-test{color:#ff8f8f!important}
+html[data-cf-dark] .verdict-accepted{color:#38d66b!important}
+html[data-cf-dark] .verdict-rejected, html[data-cf-dark] .verdict-failed{color:#ff8f8f!important}
+html[data-cf-dark] .verdict-waiting{color:var(--muted)!important}
+
+/* Problem statements, code */
+html[data-cf-dark] .problem-statement .header .title{color:var(--text)!important}
+html[data-cf-dark] .problem-statement .section-title, html[data-cf-dark] .problem-statement .property-title{color:var(--caption)!important}
+html[data-cf-dark] .sample-test .input, html[data-cf-dark] .sample-test .output, html[data-cf-dark] .sample-test .title{border-color:var(--border)!important;background:transparent!important}
+html[data-cf-dark] pre, html[data-cf-dark] code, html[data-cf-dark] .prettyprint, html[data-cf-dark] tt,
+html[data-cf-dark] .sample-test pre, html[data-cf-dark] .test-example-line-even{background:#202833!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] .test-example-line-odd{background:#262f3b!important}
+html[data-cf-dark] .tex-span, html[data-cf-dark] .tex-font-style-tt{color:var(--text)!important}
+/* prettify syntax colours */
+html[data-cf-dark] .prettyprint .kwd{color:#c792ea!important}
+html[data-cf-dark] .prettyprint .str{color:#c3e88d!important}
+html[data-cf-dark] .prettyprint .com{color:#7f8c98!important}
+html[data-cf-dark] .prettyprint .lit{color:#f78c6c!important}
+html[data-cf-dark] .prettyprint .typ{color:#ffcb6b!important}
+html[data-cf-dark] .prettyprint .pln, html[data-cf-dark] .prettyprint .pun{color:var(--text)!important}
+html[data-cf-dark] ol.linenums li{background:transparent!important;color:var(--muted)}
+
+/* Forms */
+html[data-cf-dark] input, html[data-cf-dark] select, html[data-cf-dark] textarea, html[data-cf-dark] button{
+  background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html[data-cf-dark] input[type=submit], html[data-cf-dark] input[type=button], html[data-cf-dark] button{background:var(--row)!important}
+html[data-cf-dark] .ace_editor, html[data-cf-dark] .ace_gutter{filter:invert(.9) hue-rotate(180deg)}
+
+/* Blog / comments */
+html[data-cf-dark] .comment .ttypography, html[data-cf-dark] .comment-table .right, html[data-cf-dark] .comment-table .left{background:transparent!important}
+html[data-cf-dark] blockquote{border-left-color:var(--border)!important;color:var(--muted)!important}
+html[data-cf-dark] hr{border-color:var(--border)!important;background:var(--border)!important}
+html[data-cf-dark] .spoiler-content{background:var(--surface2)!important}
+
+/* Rating colours, brightened for a dark background */
+html[data-cf-dark] .rated-user.user-black, html[data-cf-dark] .user-black{color:#e2e8f0!important}
+html[data-cf-dark] .user-legendary::first-letter{color:#e2e8f0!important}
+html[data-cf-dark] .user-gray{color:#a0a0a0!important}
+html[data-cf-dark] .user-green{color:#3fd13f!important}
+html[data-cf-dark] .user-cyan{color:#22d3c5!important}
+html[data-cf-dark] .user-blue{color:#6b8cff!important}
+html[data-cf-dark] .user-violet{color:#d070ff!important}
+html[data-cf-dark] .user-orange{color:#ffa733!important}
+html[data-cf-dark] .user-red, html[data-cf-dark] .user-legendary{color:#ff4d4d!important}
+html[data-cf-dark] .user-admin{color:#c0c0c0!important}
+
+/* Scrollbars, overlays */
+html[data-cf-dark] ::-webkit-scrollbar{background:var(--bg)}
+html[data-cf-dark] ::-webkit-scrollbar-thumb{background:var(--row);border-radius:6px}
+html[data-cf-dark] .facebox_overlayBG{background:#000!important}
+
+/* Fixes found while testing */
+html[data-cf-dark] #header a > img{border-radius:6px;filter:brightness(.92)}
+html[data-cf-dark] .leftLava, html[data-cf-dark] .rightLava, html[data-cf-dark] .bottomLava, html[data-cf-dark] .cornerLava{background:none!important}
+html[data-cf-dark] .backLava{background:var(--surface2)!important;border-radius:4px}
+html[data-cf-dark] .second-level-menu-list li.backLava a, html[data-cf-dark] .second-level-menu-list li.current a{color:var(--caption)!important}
+html[data-cf-dark] .lt, html[data-cf-dark] .rt, html[data-cf-dark] .lb, html[data-cf-dark] .rb, html[data-cf-dark] .ilt, html[data-cf-dark] .irt{background-image:none!important}
+html[data-cf-dark] .alert, html[data-cf-dark] .alert-info{background:var(--hl)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] #MathJax_Message, html[data-cf-dark] #datepick-div, html[data-cf-dark] #cboxContent, html[data-cf-dark] .datepick-month{background:var(--surface)!important;color:var(--text)!important}
+html[data-cf-dark] .problems td, html[data-cf-dark] .problems th{background:var(--surface)!important}
+html[data-cf-dark] .tag-box{background:var(--surface2)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-cf-dark] .topic .content, html[data-cf-dark] .topic .info{background:transparent!important}
+html[data-cf-dark] .pagination li span, html[data-cf-dark] .pagination li a{background:transparent!important;color:var(--link)!important}
+html[data-cf-dark] .pagination li.active span{color:var(--text)!important;font-weight:bold}
+html[data-cf-dark] #pageContent h1, html[data-cf-dark] #pageContent h2, html[data-cf-dark] #pageContent h3,
+html[data-cf-dark] #pageContent > div > h1, html[data-cf-dark] .ttypography h1, html[data-cf-dark] .ttypography h2, html[data-cf-dark] .ttypography h3{color:var(--text)!important}
+html[data-cf-dark] .topic .title a, html[data-cf-dark] .topic .title p, html[data-cf-dark] .topic .title a p{color:var(--caption)!important}
+html[data-cf-dark] .ttypography img{background:transparent}
+
+/* ---------- Floating toggle button (always present, light or dark) ---------- */
+#cf-dark-toggle-btn{
+  all:unset; box-sizing:border-box; position:fixed; top:12px; right:12px; z-index:2147483647;
+  width:56px; height:28px; border-radius:14px; cursor:pointer;
+  background:#e6e9ee; border:1px solid #b9b9b9; box-shadow:0 2px 6px rgba(0,0,0,.18);
+  display:flex; align-items:center; justify-content:space-between; padding:0 7px;
+  font:14px/1 Verdana,sans-serif; user-select:none; transition:background .2s,border-color .2s;
+}
+#cf-dark-toggle-btn .cfdt-sun{color:#e0a100}
+#cf-dark-toggle-btn .cfdt-moon{color:#7a8699}
+#cf-dark-toggle-btn .cfdt-thumb{
+  position:absolute; top:3px; left:3px; width:20px; height:20px; border-radius:50%;
+  background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.3); transition:left .2s,background .2s;
+}
+#cf-dark-toggle-btn[aria-pressed="true"]{background:#2b3340!important; border-color:#657187!important}
+#cf-dark-toggle-btn[aria-pressed="true"] .cfdt-moon{color:#9fbfff}
+#cf-dark-toggle-btn[aria-pressed="true"] .cfdt-thumb{left:31px; background:#e2e8f0}
+#cf-dark-toggle-btn:focus-visible{outline:2px solid #8ab4ff; outline-offset:2px}

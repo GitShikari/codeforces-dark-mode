@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Codeforces Dark Mode Toggle",
+  "version": "1.0.0",
+  "description": "Toggle dark mode on any Codeforces site (codeforces.com, m1/m2/m3 mirrors, etc.).",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://codeforces.com/*",
+    "*://*.codeforces.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Toggle Codeforces dark mode"
+  },
+  "commands": {
+    "toggle-dark": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Toggle dark mode"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://codeforces.com/*",
+        "*://*.codeforces.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "dark.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
