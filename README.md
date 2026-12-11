@@ -47,7 +47,7 @@ The extension adds a `data-cf-dark` attribute to `<html>`. Every rule in `dark.c
 
 ## Known limitations
 
-- **The toggle button is not fully tested yet.** It showed up in the right place, once per page, but the page redirected partway through the test, so I couldn't confirm that clicking it switches the theme. Please try it after loading the extension.
+- The floating button was tested by injecting the extension's script into a live codeforces.com problem page with stand-ins for Chrome's storage and the page's localStorage. Clicking switched dark mode on, off and on again, and a page that loads with dark mode saved starts dark. It hasn't been tested as an installed extension yet.
 - The code editor on the submit page is darkened by inverting its colours rather than restyling it, because it draws its own colours.
 - `dark.css` targets Codeforces's usual page elements and was checked on the standings, problem and blog pages. Less common pages may still have a light box here and there.
 - There's no custom icon, so Chrome shows its default one.
