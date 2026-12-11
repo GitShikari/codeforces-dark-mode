@@ -136,3 +136,15 @@ html[data-cf-dark] .ttypography img{background:transparent}
 #cf-dark-toggle-btn[aria-pressed="true"] .cfdt-moon{color:#9fbfff}
 #cf-dark-toggle-btn[aria-pressed="true"] .cfdt-thumb{left:31px; background:#e2e8f0}
 #cf-dark-toggle-btn:focus-visible{outline:2px solid #8ab4ff; outline-offset:2px}
+
+/* Math (MathJax 2 HTML-CSS / CHTML / SVG, MathJax 3, and Codeforces .tex-span) */
+html[data-cf-dark] .MathJax, html[data-cf-dark] .MathJax *,
+html[data-cf-dark] .MathJax_CHTML, html[data-cf-dark] .MathJax_CHTML *,
+html[data-cf-dark] .MathJax_Display, html[data-cf-dark] .MathJax_Display *,
+html[data-cf-dark] .MathJax_SVG, html[data-cf-dark] .MathJax_SVG *,
+html[data-cf-dark] mjx-container, html[data-cf-dark] mjx-container *,
+html[data-cf-dark] .MathJax_Preview, html[data-cf-dark] .tex-span, html[data-cf-dark] .tex-span *{
+  color:#e8eefc!important}
+html[data-cf-dark] .MathJax_SVG svg, html[data-cf-dark] mjx-container svg{fill:currentColor!important;stroke:currentColor}
+html[data-cf-dark] .MathJax span[style*="border"], html[data-cf-dark] .MathJax_CHTML span[style*="border"]{border-color:#e8eefc!important}
+html[data-cf-dark] img.tex-formula, html[data-cf-dark] img.tex-graphics{filter:invert(.9) hue-rotate(180deg)}
